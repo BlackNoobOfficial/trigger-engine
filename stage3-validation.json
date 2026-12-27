@@ -1,0 +1,13 @@
+{
+  "mod_json_valid": true,
+  "geode_target": "6.1.0",
+  "geometry_dash_android": "2.2091",
+  "mod_id": "creators.trigger-engine",
+  "mod_version": "v0.1.3",
+  "cmake_loads_geode_sdk_subdirectory": true,
+  "cmake_calls_setup_geode_mod_after_sdk": true,
+  "explicit_registered_sprite_count": 13,
+  "android64_binary_compiled": false,
+  "installable_geode_package_included": false,
+  "reason_binary_not_built": "Geode SDK and Android NDK are not installed in this build environment."
+}

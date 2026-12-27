@@ -1,0 +1,17 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "android": "2.2091",
+    "win": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "mod_id": "creators.trigger-engine",
+  "mod_version": "v0.1.2",
+  "mod_json_valid": true,
+  "sprite_count": 13,
+  "sprite_resources_registered": true,
+  "cpp_entry_exists": true,
+  "cmake_exists": true,
+  "installable_geode_binary_included": false
+}

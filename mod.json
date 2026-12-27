@@ -1,0 +1,31 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091",
+        "win": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "creators.trigger-engine",
+    "name": "Creators Trigger Engine",
+    "version": "v0.1.3",
+    "developer": "Creators",
+    "description": "Initial Creators Trigger Engine framework with bundled trigger sprites.",
+    "resources": {
+        "sprites": [
+            "resources/sprites/action.png",
+            "resources/sprites/press.png",
+            "resources/sprites/sprite-atlas.png",
+            "resources/sprites/status-error.png",
+            "resources/sprites/status-info.png",
+            "resources/sprites/status-success.png",
+            "resources/sprites/status-warning.png",
+            "resources/sprites/touch.png",
+            "resources/sprites/trigger-active.png",
+            "resources/sprites/trigger-error.png",
+            "resources/sprites/trigger-idle.png",
+            "resources/sprites/trigger-large.png",
+            "resources/sprites/trigger-warning.png"
+        ]
+    }
+}

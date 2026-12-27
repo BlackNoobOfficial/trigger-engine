@@ -1,0 +1,10 @@
+{
+  "geode": "6.1.0",
+  "gd_android": "2.2091",
+  "mod_id": "creators.trigger-engine",
+  "mod_version": "v0.1.1",
+  "mod_json_valid": true,
+  "sprite_count": 13,
+  "cpp_entry_exists": true,
+  "cmake_exists": true
+}
